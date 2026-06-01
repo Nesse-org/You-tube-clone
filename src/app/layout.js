@@ -4,7 +4,7 @@ import Header from '@/components/Header';
 import Sidebar from '@/components/Sidebar';
 import OfflineNotifier from '@/components/OfflineNotifier';
 import styles from './layout.module.css';
-import './globals.css'; // Global CSS ulanganiga ishonch hosil qiling
+import './globals.css';
 
 export const ThemeContext = createContext();
 

@@ -1,36 +1,32 @@
-/* Dark theme (Hozirgi sizda turgan chiroyli qora dizayn) */
+/* Mavzu o'zgaruvchilari */
 .dark-theme {
   --bg-color: #0f0f0f;
-  --sidebar-bg: #0f0f0f;
   --text-color: #ffffff;
-  --card-text: #aaaaaa;
   color-scheme: dark;
 }
 
-/* Light theme (Oq rangga o'tganda hamma narsa avtomat oq bo'lishi uchun) */
 .light-theme {
   --bg-color: #ffffff;
-  --sidebar-bg: #f9f9f9;
-  --text-color: #0f0f0f;
-  --card-text: #606060;
+  --text-color: #000000;
   color-scheme: light;
 }
 
-/* BUTUN SAYTNI AVTOMATIK BOSHQARISH */
+/* Telefon va kompyuter brauzerlari uchun majburiy ranglar */
 html, body, 
 html .dark-theme, html .light-theme {
   background-color: var(--bg-color) !important;
   color: var(--text-color) !important;
+  margin: 0;
+  padding: 0;
   transition: background-color 0.2s ease, color 0.2s ease;
 }
 
-/* Agar header, sidebar yoki textlar rangi o'zgarmasa, ularni ham o'zgaruvchiga majburlaymiz: */
-header, sidebar, aside, main {
+/* Barcha asosiy qismlarni va matnlarni global boshqarish */
+header, sidebar, aside, main, nav, div[class*="sidebar"], div[class*="header"] {
   background-color: var(--bg-color) !important;
   color: var(--text-color) !important;
 }
 
-/* Videolar tagidagi matnlar (Masalan: MrBeast, views soni) */
-header h2, main h1, main h2, main h3, p, span {
+h1, h2, h3, h4, p, span, a {
   color: var(--text-color) !important;
 }
