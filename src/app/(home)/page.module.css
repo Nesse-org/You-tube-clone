@@ -1,9 +1,14 @@
-.grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
-  gap: 32px 16px;
+.container {
+  width: 100%;
+  box-sizing: border-box;
+  display: block; /* Flexbox bo'lsa, gorizontal qilib yuboradi, shuning uchun block qilamiz */
 }
 
-@media (min-width: 600px) {
-  .grid { grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); }
+.videoGrid {
+  display: grid;
+  /* Ekran kengligiga qarab 3 tadan yoki 4 tadan qilib videolarni avtomat pastga tashlaydi */
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 24px 16px; /* Qatorlar orasi 24px, yonboshlar 16px */
+  width: 100%;
+  box-sizing: border-box;
 }
