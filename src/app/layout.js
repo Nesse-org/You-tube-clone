@@ -1,18 +1,28 @@
+"use client";
+import { useState, createContext } from 'react';
+import Header from '../components/Header';
+import Sidebar from '../components/Sidebar';
+import OfflineNotifier from '../components/OfflineNotifier';
 import styles from './layout.module.css';
+import './globals.css';
+
+export const ThemeContext = createContext();
 
 export default function RootLayout({ children }) {
-  // ... qolgan kodlar
+  const [darkMode, setDarkMode] = useState(true);
+  const themeClass = darkMode ? 'dark-theme' : 'light-theme';
+
   return (
     <html lang="en" className={themeClass}>
       <body className={`${styles.body} ${themeClass}`}>
         <OfflineNotifier />
         <ThemeContext.Provider value={{ darkMode, setDarkMode }}>
           <Header />
-          <div className={styles.layoutContainer}>
-            <div className={styles.sidebarWrapper}>
+          <div className={styles.wrapper}>
+            <aside className={styles.sidebarContainer}>
               <Sidebar />
-            </div>
-            <main className={styles.mainContent}>
+            </aside>
+            <main className={styles.main}>
               {children}
             </main>
           </div>

@@ -2,21 +2,28 @@
   margin: 0;
   padding: 0;
   font-family: Arial, sans-serif;
-}
-
-.layoutContainer {
-  display: flex;
-  width: 100%;
   min-height: 100vh;
+  display: flex;
+  flex-direction: column;
 }
 
-.sidebarWrapper {
+/* Header va pastki kontentni ajratish */
+.wrapper {
+  display: flex;
+  flex: 1;
+  width: 100%;
+}
+
+/* Sidebar qat'iy o'lchamda turishi va videolarni siqmasligi uchun */
+.sidebarContainer {
   width: 240px;
   flex-shrink: 0;
 }
 
-.mainContent {
-  flex-grow: 1;
-  padding: 20px;
-  overflow-x: hidden;
+/* Videolar joylashgan asosiy qism */
+.main {
+  flex: 1;
+  padding: 24px;
+  overflow-y: auto;
+  box-sizing: border-box;
 }
