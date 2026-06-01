@@ -5,3 +5,24 @@ html, body {
     color: #ffffff;
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   }
+  /* Mavzu o'zgaruvchilari */
+.dark-theme {
+  --bg-color: #0f0f0f;
+  --text-color: #ffffff;
+  color-scheme: dark; /* Telefon brauzeriga qorong'u rejimni bildiradi */
+}
+
+.light-theme {
+  --bg-color: #ffffff;
+  --text-color: #000000;
+  color-scheme: light;
+}
+
+/* Telefon va kompyuter uchun umumiy stillar */
+html, body {
+  background-color: var(--bg-color) !important;
+  color: var(--text-color) !important;
+  margin: 0;
+  padding: 0;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
