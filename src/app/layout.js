@@ -1,16 +1,15 @@
 "use client";
-import { useState, createContext, useEffect } from 'react';
+import { useState, createContext } from 'react';
 import Header from '@/components/Header';
 import Sidebar from '@/components/Sidebar';
-import OfflineNotifier from '@/components/OfflineNotifier'; // Agar alohida fayl bo'lsa
+import OfflineNotifier from '@/components/OfflineNotifier';
 import styles from './layout.module.css';
+import './globals.css'; // Global CSS ulanganiga ishonch hosil qiling
 
 export const ThemeContext = createContext();
 
 export default function RootLayout({ children }) {
   const [darkMode, setDarkMode] = useState(true);
-
-  // Tanlangan mavzuni aniq matn sifatida saqlaymiz
   const themeClass = darkMode ? 'dark-theme' : 'light-theme';
 
   return (

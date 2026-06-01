@@ -1,15 +1,8 @@
-html, body {
-    margin: 0;
-    padding: 0;
-    background-color: #0f0f0f;
-    color: #ffffff;
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-  }
-  /* Mavzu o'zgaruvchilari */
+/* Mavzu o'zgaruvchilari */
 .dark-theme {
   --bg-color: #0f0f0f;
   --text-color: #ffffff;
-  color-scheme: dark; /* Telefon brauzeriga qorong'u rejimni bildiradi */
+  color-scheme: dark;
 }
 
 .light-theme {
@@ -18,7 +11,7 @@ html, body {
   color-scheme: light;
 }
 
-/* Telefon va kompyuter uchun umumiy stillar */
+/* Butun sahifa uchun majburiy ranglar */
 html, body {
   background-color: var(--bg-color) !important;
   color: var(--text-color) !important;
