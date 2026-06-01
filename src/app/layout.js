@@ -1,8 +1,8 @@
 "use client";
 import { useState, createContext } from 'react';
-import Header from './components/Header';
-import Sidebar from '@/components/Sidebar';
-import OfflineNotifier from '@/components/OfflineNotifier';
+import Header from '../components/Header'; // yoki '@/components/Header'
+import Sidebar from '../components/Sidebar'; // yoki '@/components/Sidebar'
+import OfflineNotifier from '../components/OfflineNotifier';
 import styles from './layout.module.css';
 import './globals.css';
 

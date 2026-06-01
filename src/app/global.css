@@ -11,7 +11,7 @@
   color-scheme: light;
 }
 
-/* Telefon va kompyuter brauzerlari uchun majburiy ranglar */
+/* Telefon va kompyuter brauzerlari uchun asosiy qismlarni o'zgartirish */
 html, body, 
 html .dark-theme, html .light-theme {
   background-color: var(--bg-color) !important;
@@ -21,7 +21,6 @@ html .dark-theme, html .light-theme {
   transition: background-color 0.2s ease, color 0.2s ease;
 }
 
-/* Barcha asosiy qismlarni va matnlarni global boshqarish */
 header, sidebar, aside, main, nav, div[class*="sidebar"], div[class*="header"] {
   background-color: var(--bg-color) !important;
   color: var(--text-color) !important;

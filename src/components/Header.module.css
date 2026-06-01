@@ -76,7 +76,6 @@
   gap: 12px;
 }
 
-/* Mavzu almashtiradigan dumaloq tugma */
 .themeToggle {
   background: none;
   border: none;
@@ -91,10 +90,6 @@
   justify-content: center;
   background-color: #222222;
   transition: background-color 0.2s;
-}
-
-.themeToggle:hover {
-  background-color: #333333;
 }
 
 .signInButton {

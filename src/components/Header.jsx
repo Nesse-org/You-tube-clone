@@ -1,6 +1,6 @@
 "use client";
 import { useContext } from 'react';
-import { ThemeContext } from '@/app/layout';
+import { ThemeContext } from '../app/layout'; // To'g'ri yo'lga ishonch hosil qiling
 import styles from './Header.module.css';
 
 export default function Header() {
@@ -8,7 +8,6 @@ export default function Header() {
 
   return (
     <header className={styles.header}>
-      {/* Chap qism: Logo */}
       <div className={styles.leftSection}>
         <span className={styles.menuIcon}>☰</span>
         <div className={styles.logoWrapper}>
@@ -18,19 +17,12 @@ export default function Header() {
         </div>
       </div>
 
-      {/* O'rta qism: Qidiruv paneli */}
       <div className={styles.centerSection}>
-        <input 
-          type="text" 
-          placeholder="Поиск" 
-          className={styles.searchInput}
-        />
+        <input type="text" placeholder="Поиск" className={styles.searchInput} />
         <button className={styles.searchButton}>🔍</button>
       </div>
 
-      {/* O'ng qism: Amallar */}
       <div className={styles.rightSection}>
-        {/* Dark / Light Mode O'zgartirgich tugmasi */}
         <button 
           onClick={() => setDarkMode(!darkMode)}
           className={styles.themeToggle}
@@ -38,8 +30,6 @@ export default function Header() {
         >
           {darkMode ? '☀️' : '🌙'}
         </button>
-
-        {/* Sign In */}
         <button className={styles.signInButton}>👤 Sign In</button>
       </div>
     </header>
