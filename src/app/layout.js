@@ -4,7 +4,7 @@ import Header from '../components/Header'; // yoki '@/components/Header'
 import Sidebar from '../components/Sidebar'; // yoki '@/components/Sidebar'
 import OfflineNotifier from '../components/OfflineNotifier';
 import styles from './layout.module.css';
-import './globals.css';
+import './global.css';
 
 export const ThemeContext = createContext();
 
