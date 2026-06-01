@@ -1,0 +1,66 @@
+.skeletonGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 20px;
+    padding: 20px;
+    width: 100%;
+  }
+  
+  .skeletonCard {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  
+  .thumbnail {
+    width: 100%;
+    aspect-ratio: 16/9;
+    background-color: #222222;
+    border-radius: 12px;
+  }
+  
+  .details {
+    display: flex;
+    gap: 12px;
+    margin-top: 4px;
+  }
+  
+  .avatar {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background-color: #222222;
+    flex-shrink: 0;
+  }
+  
+  .textWrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    width: 100%;
+  }
+  
+  .titleLine {
+    width: 85%;
+    height: 16px;
+    background-color: #222222;
+    border-radius: 4px;
+  }
+  
+  .metaLine {
+    width: 50%;
+    height: 12px;
+    background-color: #222222;
+    border-radius: 4px;
+  }
+  
+  /* Pulslanuvchi Shimmer animatsiyasi */
+  .shimmer {
+    animation: pulse 1.5s infinite ease-in-out;
+  }
+  
+  @keyframes pulse {
+    0% { opacity: 0.6; }
+    50% { opacity: 0.3; }
+    100% { opacity: 0.6; }
+  }
