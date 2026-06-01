@@ -2,7 +2,6 @@
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
     gap: 20px;
-    padding: 20px;
     width: 100%;
   }
   
@@ -15,8 +14,21 @@
   .thumbnail {
     width: 100%;
     aspect-ratio: 16/9;
-    background-color: #222222;
     border-radius: 12px;
+  }
+  
+  :global(.dark-theme) .thumbnail, 
+  :global(.dark-theme) .avatar, 
+  :global(.dark-theme) .titleLine, 
+  :global(.dark-theme) .metaLine {
+    background-color: #272727;
+  }
+  
+  :global(.light-theme) .thumbnail, 
+  :global(.light-theme) .avatar, 
+  :global(.light-theme) .titleLine, 
+  :global(.light-theme) .metaLine {
+    background-color: #e5e5e5;
   }
   
   .details {
@@ -29,7 +41,6 @@
     width: 36px;
     height: 36px;
     border-radius: 50%;
-    background-color: #222222;
     flex-shrink: 0;
   }
   
@@ -43,14 +54,12 @@
   .titleLine {
     width: 85%;
     height: 16px;
-    background-color: #222222;
     border-radius: 4px;
   }
   
   .metaLine {
     width: 50%;
     height: 12px;
-    background-color: #222222;
     border-radius: 4px;
   }
   
