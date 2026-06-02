@@ -137,3 +137,8 @@
   font-weight: 500;
   font-size: 14px;
 }
+.userInfo { display: flex; align-items: center; gap: 8px; }
+.avatar { width: 32px; height: 32px; border-radius: 50%; border: 2px solid #ff0000; }
+.userName { color: var(--text-primary, #fff); font-size: 14px; font-weight: 500; }
+.logoutBtn { background: transparent; border: 1px solid #555; color: #aaa; padding: 4px 10px; border-radius: 6px; cursor: pointer; font-size: 12px; }
+.logoutBtn:hover { border-color: #ff0000; color: #ff0000; }

@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 import Link from 'next/link';
 import { useEffect, useState } from 'react';
 import { getHistory } from '@/hooks/useHistory';
@@ -21,14 +21,14 @@ export default function VideoCard({ video }) {
           alt="" 
         />
         <span className={styles.duration}>{video.duration}</span>
-        {watched && <span className={styles.watchedBadge}>✓ Watched</span>}
+        {watched && <span className={styles.watchedBadge}>âœ“ Watched</span>}
       </div>
       <div className={styles.details}>
-        <div className={styles.avatar}>MB</div>
+       <div className={styles.avatar}>{video.channel ? video.channel[0].toUpperCase() : 'Y'}</div>
         <div className={styles.meta}>
           <h3 className={styles.title}>{video.title}</h3>
-          <p className={styles.channel}>MrBeast ✔</p>
-          <p className={styles.stats}>{video.views} • {video.time}</p>
+          <p className={styles.channel}>{video.channel}</p>
+          <p className={styles.stats}>{video.views} â€¢ {video.time}</p>
         </div>
       </div>
     </Link>

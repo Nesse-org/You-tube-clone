@@ -253,4 +253,5 @@
   background: #000;
   scrollbar-width: none;
 }
-.container::-webkit-scrollbar { display: none; }
+.container::-webkit-scrollbar { display: none; }.muteBtn { position: absolute; top: 60px; right: 12px; z-index: 10; background: rgba(0,0,0,0.6); border-radius: 50%; width: 40px; height: 40px; display: flex; align-items: center; justify-content: center; cursor: pointer; font-size: 18px; }
+.globalMute { position: fixed; top: 70px; right: 20px; z-index: 100; background: rgba(0,0,0,0.8); color: #fff; border: none; border-radius: 20px; padding: 8px 16px; cursor: pointer; font-size: 14px; }
